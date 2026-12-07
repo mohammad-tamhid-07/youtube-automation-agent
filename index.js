@@ -2531,4 +2531,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = app
+const agent = new YouTubeAutomationAgent(); if (require.main === module) { agent.start().catch(error => { console.error(chalk.red('Fatal error:'), error); process.exit(1); }); } module.exports = agent.app 

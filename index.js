@@ -2531,4 +2531,5 @@ if (require.main === module) {
   });
 }
 
-module.exports = { YouTubeAutomationAgent };
+
+module.exports

@@ -2531,5 +2531,4 @@ if (require.main === module) {
   });
 }
 
-
-module.exports
+module.exports = app
